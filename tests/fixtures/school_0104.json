@@ -1,0 +1,588 @@
+{
+  "detail": {
+    "SchoolID": "0104",
+    "NameIHSA": "Albion (Edwards County)",
+    "NameFormal": "Edwards County High School",
+    "NameShort": "Edwards County",
+    "SchoolType": "full member",
+    "Colors": "Red/Black",
+    "Phone": "618-445-2325",
+    "Fax": "618-445-3154",
+    "NFHSNetwork_School_Landing": "https://www.nfhsnetwork.com/schools/edwards-county-high-school-albion-il",
+    "GoFan_School_Landing": "https://gofan.co/app/school/IL16682",
+    "PublicPrivate": "Public",
+    "POBox": null,
+    "Address": "361 W. Main",
+    "City": "Albion",
+    "Zip": "62806",
+    "Longitude": "88.0679",
+    "Latitude": "38.3766",
+    "County": "Edwards",
+    "CitiesInDistrict": "Albion; West Salem; Bone Gap; Browns",
+    "URL": "www.echs.edwrds.k12.il.us",
+    "Division": 7,
+    "NicknameGirls": "Lions",
+    "District": 20,
+    "NicknameBoys": "Lions",
+    "EnrollmentString": "215",
+    "Enrollment": "215.00",
+    "MultiplierNB": null,
+    "OfficialNotation": null,
+    "AthleticsURL": null,
+    "Gender": "Coed",
+    "Logo": "Albion (Edwards County)",
+    "membershipType": "full member",
+    "SchoolLogo": "Albion (Edwards County)",
+    "schoolType": "Boundary",
+    "enrollmentType": "Public",
+    "isCPS": "false",
+    "hasBoundary": "true",
+    "type": "public",
+    "Conferences": [
+      {
+        "SchoolID": "0104",
+        "ConferenceName": "Black Diamond",
+        "Division": null,
+        "ActivityID": null
+      }
+    ]
+  },
+  "staff": {
+    "data": {
+      "Administration": [
+        {
+          "PersonID": 116862,
+          "Name": "Person 2",
+          "DefaultTitle": "IHSA Official Representative",
+          "HasEmail": true,
+          "LastName": "Last2",
+          "RoleID": "A0-OffRep",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 843,
+          "Name": "Mr. Person 3",
+          "DefaultTitle": "Superintendent",
+          "HasEmail": true,
+          "LastName": "Last3",
+          "RoleID": "A1-Super",
+          "Phone": "555-555-0003",
+          "Fax": "555-555-5003"
+        },
+        {
+          "PersonID": 142915,
+          "Name": "Person 4",
+          "DefaultTitle": "Principal",
+          "HasEmail": true,
+          "LastName": "Last4",
+          "RoleID": "B1-Prin",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 116862,
+          "Name": "Person 5",
+          "DefaultTitle": "Principal",
+          "HasEmail": true,
+          "LastName": "Last5",
+          "RoleID": "B1-Prin",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 123401,
+          "Name": "Person 6",
+          "DefaultTitle": "Boys Athletic Director",
+          "HasEmail": true,
+          "LastName": "Last6",
+          "RoleID": "C1-BoysAD",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 47032,
+          "Name": "Person 7",
+          "DefaultTitle": "Asst. Boys Athletic Director",
+          "HasEmail": true,
+          "LastName": "Last7",
+          "RoleID": "C3-BoysAD2",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 123401,
+          "Name": "Person 8",
+          "DefaultTitle": "Girls Athletic Director",
+          "HasEmail": true,
+          "LastName": "Last8",
+          "RoleID": "D1-GirlsAD",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 47032,
+          "Name": "Person 9",
+          "DefaultTitle": "Asst. Girls Athletic Director",
+          "HasEmail": true,
+          "LastName": "Last9",
+          "RoleID": "D3-GirlsAD2",
+          "Phone": "",
+          "Fax": ""
+        }
+      ],
+      "Boys Athletics - Head Coaches": [
+        {
+          "PersonID": 66908,
+          "Name": "Person 10",
+          "DefaultTitle": "Boys Baseball Head Coach",
+          "HasEmail": true,
+          "LastName": "Last10",
+          "RoleID": "HCB-BA",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 43558,
+          "Name": "Mr. Person 11",
+          "DefaultTitle": "Boys Basketball Head Coach",
+          "HasEmail": true,
+          "LastName": "Last11",
+          "RoleID": "HCB-BKB",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 47032,
+          "Name": "Person 12",
+          "DefaultTitle": "Boys Football Head Coach",
+          "HasEmail": true,
+          "LastName": "Last12",
+          "RoleID": "HCB-FB",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 126660,
+          "Name": "Person 13",
+          "DefaultTitle": "Boys Golf Head Coach",
+          "HasEmail": true,
+          "LastName": "Last13",
+          "RoleID": "HCB-GOB",
+          "Phone": "",
+          "Fax": ""
+        }
+      ],
+      "Girls Athletics - Head Coaches": [
+        {
+          "PersonID": 48435,
+          "Name": "Person 14",
+          "DefaultTitle": "Girls Basketball Head Coach",
+          "HasEmail": true,
+          "LastName": "Last14",
+          "RoleID": "HCG-BKG",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 116313,
+          "Name": "Person 15",
+          "DefaultTitle": "Competitive Cheerleading Head Coach",
+          "HasEmail": true,
+          "LastName": "Last15",
+          "RoleID": "HCG-CHC",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 126660,
+          "Name": "Person 16",
+          "DefaultTitle": "Girls Golf Head Coach",
+          "HasEmail": true,
+          "LastName": "Last16",
+          "RoleID": "HCG-GOG",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 71126,
+          "Name": "Person 17",
+          "DefaultTitle": "Girls Softball Head Coach",
+          "HasEmail": true,
+          "LastName": "Last17",
+          "RoleID": "HCG-SBG",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 133394,
+          "Name": "Mrs. Person 18",
+          "DefaultTitle": "Girls Volleyball Head Coach",
+          "HasEmail": true,
+          "LastName": "Last18",
+          "RoleID": "HCG-VBG",
+          "Phone": "",
+          "Fax": ""
+        }
+      ],
+      "Athletic Medical Staff": [
+        {
+          "PersonID": 58664,
+          "Name": "Person 19",
+          "DefaultTitle": "Certified Athletic Trainer",
+          "HasEmail": true,
+          "LastName": "Last19",
+          "RoleID": "G1-Trainer",
+          "Phone": "",
+          "Fax": ""
+        }
+      ],
+      "Activities - Head Coaches, Advisers, and Directors": [
+        {
+          "PersonID": 77159,
+          "Name": "Mrs. Person 20",
+          "DefaultTitle": "Band Director",
+          "HasEmail": true,
+          "LastName": "Last20",
+          "RoleID": "HCA-MUS1",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 77159,
+          "Name": "Mrs. Person 21",
+          "DefaultTitle": "Vocal Director",
+          "HasEmail": true,
+          "LastName": "Last21",
+          "RoleID": "HCA-MUS3",
+          "Phone": "",
+          "Fax": ""
+        },
+        {
+          "PersonID": 93406,
+          "Name": "Mr. Person 22",
+          "DefaultTitle": "Scholastic Bowl Coach",
+          "HasEmail": true,
+          "LastName": "Last22",
+          "RoleID": "HCA-SCB",
+          "Phone": "555-555-0022",
+          "Fax": ""
+        }
+      ],
+      "Non-Competitive Activities - Head Coaches, Advisers, and Directors": [
+        {
+          "PersonID": 116313,
+          "Name": "Person 23",
+          "DefaultTitle": "Sideline Cheer Coach",
+          "HasEmail": true,
+          "LastName": "Last23",
+          "RoleID": "HCN-CH",
+          "Phone": "",
+          "Fax": ""
+        }
+      ]
+    }
+  },
+  "entries": {
+    "data": [
+      {
+        "TournamentID": "GOB.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "GOB",
+        "ActivityName": "Boys Golf",
+        "Season": "F",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "1A",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": null,
+        "MaxPrepsGenderSport": null,
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": null,
+          "OverallLoss": null,
+          "OverallTie": null
+        }
+      },
+      {
+        "TournamentID": "GOG.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "GOG",
+        "ActivityName": "Girls Golf",
+        "Season": "F",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "1A",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "I",
+        "MaxPrepsID": null,
+        "MaxPrepsGenderSport": null,
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": null,
+          "OverallLoss": null,
+          "OverallTie": null
+        }
+      },
+      {
+        "TournamentID": "VBG.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "VBG",
+        "ActivityName": "Girls Volleyball",
+        "Season": "F",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "1A",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": "79b72866-dda3-4c6f-9dcc-657d8154eaef",
+        "MaxPrepsGenderSport": "girls, volleyball",
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": 34,
+          "OverallLoss": 5,
+          "OverallTie": 0
+        }
+      },
+      {
+        "TournamentID": "FB.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "FB",
+        "ActivityName": "Football",
+        "Season": "F",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "-",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": "79b72866-dda3-4c6f-9dcc-657d8154eaef",
+        "MaxPrepsGenderSport": "boys, football",
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": 2,
+          "OverallLoss": 7,
+          "OverallTie": 0
+        }
+      },
+      {
+        "TournamentID": "BKG.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "BKG",
+        "ActivityName": "Girls Basketball",
+        "Season": "W",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "1A",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": "79b72866-dda3-4c6f-9dcc-657d8154eaef",
+        "MaxPrepsGenderSport": "girls,basketball",
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": 29,
+          "OverallLoss": 6,
+          "OverallTie": 0
+        }
+      },
+      {
+        "TournamentID": "BKB.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "BKB",
+        "ActivityName": "Boys Basketball",
+        "Season": "W",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "1A",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": "79b72866-dda3-4c6f-9dcc-657d8154eaef",
+        "MaxPrepsGenderSport": "boys,basketball",
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": 20,
+          "OverallLoss": 11,
+          "OverallTie": 0
+        }
+      },
+      {
+        "TournamentID": "SBG.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "SBG",
+        "ActivityName": "Softball",
+        "Season": "S",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "1A",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": "79b72866-dda3-4c6f-9dcc-657d8154eaef",
+        "MaxPrepsGenderSport": "girls, softball",
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": 8,
+          "OverallLoss": 4,
+          "OverallTie": 0
+        }
+      },
+      {
+        "TournamentID": "BA.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "BA",
+        "ActivityName": "Baseball",
+        "Season": "S",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "1A",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": "79b72866-dda3-4c6f-9dcc-657d8154eaef",
+        "MaxPrepsGenderSport": "boys, baseball",
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": 4,
+          "OverallLoss": 4,
+          "OverallTie": 0
+        }
+      },
+      {
+        "TournamentID": "MSE.2025-26",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "MSE",
+        "ActivityName": "Music Solo & Ensemble",
+        "Season": "A",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "C",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": null,
+        "MaxPrepsGenderSport": null,
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": null,
+          "OverallLoss": null,
+          "OverallTie": null
+        }
+      },
+      {
+        "TournamentID": "SCB.2025-26.1A",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "SCB",
+        "ActivityName": "Scholastic Bowl",
+        "Season": "A",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "1A",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": null,
+        "MaxPrepsGenderSport": null,
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": null,
+          "OverallLoss": null,
+          "OverallTie": null
+        }
+      },
+      {
+        "TournamentID": "MO.2025-26",
+        "SchoolTerm": "2025-26",
+        "ActivityID": "MO",
+        "ActivityName": "Music Organization",
+        "Season": "A",
+        "SchoolID": "0104",
+        "EntryName": "Albion (Edwards County)",
+        "NameFormal": "Edwards County High School",
+        "MultiplierNB": null,
+        "Coop": null,
+        "Class": "C",
+        "TotalEnrollment": 215,
+        "Waiver": null,
+        "Latitude": "38.3766",
+        "Longitude": "88.0679",
+        "EntryStatus": "Y",
+        "EntryType": "T",
+        "MaxPrepsID": null,
+        "MaxPrepsGenderSport": null,
+        "teamrecord": {
+          "ScheduleCount": null,
+          "OverallWins": null,
+          "OverallLoss": null,
+          "OverallTie": null
+        }
+      }
+    ],
+    "count": 11
+  }
+}
